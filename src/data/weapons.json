@@ -1,0 +1,22 @@
+{
+  "epee": {
+    "base": {
+      "acier": { "degats": "3d3+3", "percee": "3"},
+      "acier_noir": { "degats": "3d4+4", "percee": "4"}
+    },
+    "+1": {
+      "acier": { "degats": "3d4+4", "percee": "4"},
+      "acier_noir": { "degats": "4d4+5", "percee": "5"}
+    }
+  },
+  "dague": {
+    "base": {
+      "acier": { "degats": "3d3+3", "percee": "3"},
+      "acier_noir": { "degats": "3d4+4", "percee": "4"}
+    },
+    "+1": {
+      "acier": { "degats": "3d4+4", "percee": "4"},
+      "acier_noir": { "degats": "4d4+5", "percee": "5"}
+    }
+  }
+}

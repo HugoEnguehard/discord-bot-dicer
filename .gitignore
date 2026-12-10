@@ -25,3 +25,4 @@ logs/
 # Runtime dice data; the reviewed RAF source remains versioned.
 src/data/*
 !src/data/raf.json
+!/src/data/weapons.json
